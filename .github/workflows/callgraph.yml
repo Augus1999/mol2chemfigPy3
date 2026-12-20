@@ -22,15 +22,15 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
-    - name: Set up Python 3.10
+    - name: Set up Python 3.14
       uses: actions/setup-python@v3
       with:
-        python-version: "3.10"
+        python-version: "3.14"
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
         sudo apt update
-        python -m pip install git+https://github.com/Technologicat/pyan.git
+        python -m pip install pyan3
         sudo apt install graphviz
     - name: Build static call-graph
       run: |
@@ -55,18 +55,3 @@ jobs:
         fetch: false
         pull: ''
         push: true
-      #run: |
-      #  git config --global user.name "${{ github.actor }}"
-      #  git config --global user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
-      #  git config --global user.signingkey "${{ secrets.NOREPLY_GPG_KEY_ID }}"
-      #  git config --global commit.gpgsign true
-      #  git config --global tag.gpgSign true
-
-        # stage any file changes to be committed
-      #  git add .
-
-        # make commit with staged changes
-      #  git commit -m 'Updated call-graph'
-
-        # push the commit back up to source GitHub repository
-      #  git push
