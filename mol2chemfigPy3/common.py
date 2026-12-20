@@ -31,8 +31,8 @@ For more information, type '%(program_name)s --help'.
 
 _help_blurb = """
 %(program_name)s version %(version)s, originally by Eric Brefo-Mensah and Michael Palmer;
-Re-written in python3 by Nianze A. TAO (Omozawa SUENO) in 2021.*
-*Visit https://augus1999.github.io/mol2chemfigPy3/ for more details.
+Re-written in Python3 by Nianze A. TAO in 2021.*
+* Visit https://augus1999.github.io/mol2chemfigPy3/ for more details.
 %(program_name)s generates chemfig code from molfiles. Usage example:
 
 %(program_name)s --angle=45 --aromatic-circles somefile.mol
