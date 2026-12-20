@@ -9,9 +9,7 @@ from pathlib import Path
 import pyan
 
 cwd = Path(__file__).parent
-# fns = glob(str((cwd.parent / "mol2chemfigPy3/*.py").resolve()))
 html = pyan.create_callgraph(
-    # filenames=fns,
     filenames=f"{cwd.parent.resolve()}/mol2chemfigPy3/*.py",
     namespace="mol2chemfigPy3",
     format="svg",
@@ -19,10 +17,11 @@ html = pyan.create_callgraph(
     nested_groups=True,
     draw_defines=True,
     draw_uses=True,
-    depth=2,                   # 0=modules, 1=+classes, 2=+methods, None=full
+    depth=2,
     direction="both",
     concentrate=True,
     root=(cwd.parent / "mol2chemfigPy3").resolve().__str__(),
+    exclude=[f"{cwd.parent.resolve()}/mol2chemfigPy3/__init__.py"],
 )
 cwd_n = cwd.parent.resolve().__str__()
 if platform.system() == "Windows":
