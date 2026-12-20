@@ -8,8 +8,6 @@
 
 * [Python API](./section//3_python_api.md)
 
-* [Static callgraph](./section/4_callgraph.svg)
-
 * [Background story](./section/5_background_story.md)
 
 * <a href="https://raw.githubusercontent.com/Augus1999/mol2chemfigPy3/refs/heads/main/LICENSE" target="_blank">License <img src="image/external_link.png" alt="open in new tab" width=15></a>
