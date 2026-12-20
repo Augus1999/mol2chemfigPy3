@@ -28,7 +28,7 @@ setup(
     description="python3 version of mol2chemfig",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    license="MIT",
+    license="LicenseRef-MITNC-1.0",
     license_files=["LICEN[CS]E*"],
     package_dir={"mol2chemfigPy3": "mol2chemfigPy3"},
     author="Nianze A. Tao",
